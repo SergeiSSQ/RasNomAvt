@@ -1,0 +1,41 @@
+# Visual Studio
+.vs/
+bin/
+obj/
+Debug/
+Release/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# NuGet
+packages/
+*.nupkg
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+
+# Runtime data
+*.db
+*.sqlite
+*.sqlite3
+*.log
+
+# Media/test files
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.wmv
+
+# OS/editor
+.DS_Store
+Thumbs.db
+desktop.ini

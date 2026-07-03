@@ -1,0 +1,70 @@
+﻿<Window x:Class="SmartYardWpf.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Умный двор - видео"
+        Height="650"
+        Width="760"
+        WindowStartupLocation="CenterScreen">
+    <Grid Margin="15">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="360"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <StackPanel Grid.Row="0" Orientation="Horizontal" Margin="0,0,0,10">
+            <Button x:Name="LoadImageButton"
+                    Content="Загрузить фото"
+                    Width="150"
+                    Height="35"
+                    Click="LoadImageButton_Click"/>
+
+            <Button x:Name="LoadVideoButton"
+                    Content="Загрузить видео"
+                    Width="150"
+                    Height="35"
+                    Margin="10,0,0,0"
+                    Click="LoadVideoButton_Click"/>
+
+            <Button x:Name="RecognizeButton"
+                    Content="Распознать"
+                    Width="150"
+                    Height="35"
+                    Margin="10,0,0,0"
+                    Click="RecognizeButton_Click"/>
+
+            <TextBlock x:Name="StatusTextBlock"
+                       Text="Готово"
+                       VerticalAlignment="Center"
+                       Margin="15,0,0,0"/>
+        </StackPanel>
+
+        <Border Grid.Row="1"
+                BorderBrush="Gray"
+                BorderThickness="1"
+                Background="#EEEEEE">
+            <Image x:Name="CarImage"
+                   Stretch="Uniform"/>
+        </Border>
+
+        <StackPanel Grid.Row="2" Margin="0,15,0,10">
+            <TextBlock x:Name="PlateTextBlock"
+                       Text="Номер: -"
+                       FontSize="22"
+                       FontWeight="Bold"/>
+
+            <TextBlock x:Name="DateTimeTextBlock"
+                       Text="Дата и время: -"
+                       FontSize="16"
+                       Margin="0,5,0,0"/>
+        </StackPanel>
+
+        <TextBox x:Name="AllTextBox"
+                 Grid.Row="3"
+                 TextWrapping="Wrap"
+                 VerticalScrollBarVisibility="Auto"
+                 IsReadOnly="True"
+                 Text="---"/>
+    </Grid>
+</Window>
